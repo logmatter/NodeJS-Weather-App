@@ -1,8 +1,8 @@
-// ./weather-app/python/js/forecast-temperature.js
+// ./weather-app/python/flask-d3/templates/js/forecast-temp.js
 
 // > Forecast data passed from server:
-// Accessing data passed from Flask server
 const graphData = {{ data.forecast_data | safe }}
+
 // Setting dimenesions of SVG:
 const margin = { top: 30, right: 50, bottom: 30, left: 50 };
 const svgWidth = 1000;
@@ -69,7 +69,7 @@ const plot = (data) => {
   // Adding Text:
   svg.append('text')
     .attr('transform', 'translate(' + (figHeight - 100) + ',' + y(graphData[0].temp) + ')')
-    .attr('dy', '0.35em')
+    .attr('dy', '0.15px')
     .attr('text-anchor', 'start')
     .style('fill', 'green')
     .text('Forecast (deg.C)');

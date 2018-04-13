@@ -2,15 +2,17 @@
 
 {% block content %}
 
-  <h1>Forecasted & Historical Temperature</h1>
+  <h1>Forecasted Temperature Data</h1>
 
   {% block javascript %}
-  <script type='text/javascript' src="http://d3js.org/d3.v3.min.js"></script>
-  <div id='graphDiv'></div>
+
+    <script type='text/javascript' src="http://d3js.org/d3.v3.min.js"></script>
+    <div id='graphDiv'></div>
 
     <script type='text/javascript'>
-      {% include './js/forecast-temperature.js' %}
+      {% include './js/forecast-temp.js' %}
     </script>
+
   {% endblock %}
 
 {% endblock %}
